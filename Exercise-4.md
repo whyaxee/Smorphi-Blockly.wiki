@@ -1,22 +1,20 @@
 This exercise is still currently under revision. We will update the latest version soon!
 ## Items needed:
-* An assembled Smorphi mini/ Smorphi <sup>2</sup>
+* An assembled Smorphi mini / Smorphi <sup>2</sup>
 * A computer
 * A USB to USB-c cable
 * Internet connection
 ## Objectives of exercise:
-1. Learn about the various common coding languages being used today
-2. Delve in depth into Arduino coding language
-3. Learn about basic coding structures like, if, else, for etc.
+1. Learn about the various features of SmorphiBlockly
+2. How to code using SmorphiBlocky
 
 <br />
 
 Steps | Description
 -- | --
-1 | [Commonly used coding languages used nowadays]<br><br />There are many different types of coding languages available currently, and each coding language is optimised for development of different things, like apps, websites, databases etc.<br /><br />Some of the most commonly used coding languages currently is JavaScript, Java, and Python. https://bootcamp.berkeley.edu/blog/most-in-demand-programming-languages/. Each of the coding language have their own structures and way of usage but the main thing you should learn, to easily pick up any coding language in the future is the logic or thought process to write usable code.<br /><br />In these series of exercises, you will be mainly exposed to Arduino which has a similar coding structure to Java.<br /><br />_Food for thought: What other commonly used coding languages can you find and what are they commonly used for?_<br /><br />
-2 | [Basic coding structure of Arduino]<br><br />To use Arduino, you have to first know what the structure of the Arduino code and what various symbols the code may use mean. You can find out more about the Arduino coding language, C++, it’s structure and how to use it here: https://create.arduino.cc/projecthub/lina-tech-explorations/the-basics-of-arduino-programming-program-structure-functi-f5fb2c<br /><br />
-3 | [Introduction to loops and conditionals]<br><br />Now. let’s learn about loops and conditionals in coding. Loops, as its name implies, allows for the block of code within it to be repeated multiple times, until the end condition is fulfilled. As for Conditionals, it diverts the flow of the code as different conditions are fulfilled, cause the code to react differently, hence the name.<br />You can explore some code examples via this link: https://techexplorations.com/guides/arduino/begin/lsn7/ <br />Then, lets try these loops and conditionals on your Smorphi.<br /><br />
-4 | [Use ‘if…else’ on Smorphi]<br><br />In the article, you would have seen some pseudo code regarding the ‘if…else’ conditional. Let try to implement a variation on smorphi.<br /><br />
-5 | [Use ‘switch’ on Smorphi]<br><br />In the article, you would have seen some pseudo code regarding the ‘if…else’ conditional. Let try to implement a variation on smorphi.<br /><br />
-6 | [Use ‘for’ with exercises]
-7 | [Use ‘while’ and ‘do…while’ with exercises]
+1 | [Smorphi Initialization]<br><br />This is the first tab in SmorphiBlockly. When you click on Smorphi_Init, you will see this<br /><br />(INSERT IMAGE) <br /><br /> The code blocks in green are the various initialization you can may need to use when coding. For Smorphi related codes, you will need to use the Initialize Smorphi code block. When you put the initialization code block, the required libraries will be included. Based on what you need work with on your Smorphi, you will have to initialize the following. For eg. If you are working with sensors on Smorphi, you will need to use the Initialize_Sensors code block.<br /><br />The code blocks in blue allow us to set our variable to the sensor readings recorded on Smorphi. <br /><br />
+2 | [Smorphi Variables]<br><br /> In this tab, you will see the variables that are frequently used on Smorphi. You can set values to these variables or use them for comparison. For eg. You want to check if the front sensor detected something, you can utilise the variable Front_IR_State to check what is the value of this variable.<br /><br />
+3 | [Smorphi Actions]<br><br />In this tab, you will see code blocks that will allow the Smorphi to do certain actions. For eg. the Move_Forward block will allow you to move Smorphi forward. You can change the direction that Smoprhi move by clicking on the dropdown which will display the different directions. Something worth noting, the sm_resetM1 block allows Smorphi to reset its velocity.<br /><br />
+4 | [Smorphi Logic]<br><br />In this tab, you will see some Boolean operators, values and a if statement. They are usually used to check for certain conditions that happen to Smorphi. For eg. If Front_Sensor_State == 1, Smorphi will move forward. <br /><br />
+5 | [General code blocks]<br><br />The rest of the tabs contain common operations we can use for our code. You can take a look at each of them and figure how to utilise them in your code. <br /><br />
+6 | [Building your first Blockly Code]<br><br />Now that you know about the various functions of SmorphiBlockly, let's try building your first Blockly code! Try making Smorphi 
